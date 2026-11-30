@@ -100,8 +100,6 @@ The finished app is `publish\ScreenShotsSorter.exe`. It is a single small file; 
 
 ### Build with the command line
 
-`build.bat` runs this command, which you can also run yourself:
-
 ```
 dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish
 ```
