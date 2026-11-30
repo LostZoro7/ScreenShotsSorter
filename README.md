@@ -1,7 +1,6 @@
 # ScreenShotsSorter
 
 A small Windows app that gathers screenshots from all your game and app folders into one place, automatically, in the background.
-
 Tools like AMD Software, NVIDIA App/GeForce Experience and others save screenshots into a separate subfolder for every game. ScreenShotsSorter watches those folders and moves every new screenshot into a single folder you choose, so you never have to dig through ten different directories.
 
 <p align="center">
