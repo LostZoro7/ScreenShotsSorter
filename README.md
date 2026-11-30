@@ -88,15 +88,6 @@ ScreenShotsSorter is a WPF app (C#, .NET 8), so it can only be built on Windows.
 - [Git](https://git-scm.com/downloads) (only to clone the repository)
 - Optional: Visual Studio 2022 (version 17.8 or newer) or any editor you like
 
-### Quick build
-
-```
-git clone https://github.com/LostZoro7/ScreenShotsSorter.git
-cd ScreenShotsSorter
-build.bat
-```
-
-The finished app is `publish\ScreenShotsSorter.exe`. It is a single small file; the machine running it needs the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ### Build with the command line
 
