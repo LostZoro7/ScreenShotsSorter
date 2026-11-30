@@ -154,7 +154,6 @@ The app allows only one running copy, and it keeps running in the background whe
 | `Settings.cs` | Saved settings and the Start with Windows entry |
 | `ScrollConverters.cs` | Helper for the custom scrollbar |
 | `ScreenShotsSorter.csproj` | Project file (target framework, version, icon) |
-| `build.bat` | One-click release build |
 
 ## FAQ
 
